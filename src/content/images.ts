@@ -8,7 +8,8 @@ export type GalleryPhoto = Photo & {
 export const images = {
   hero: {
     src: "/images/hero.png",
-    alt: "Rendering of The Unionville condominium residences",
+    video: "/videos/hero.mp4",
+    alt: "Flythrough of The Unionville condominium residences",
     width: 2400,
     height: 1360,
   },

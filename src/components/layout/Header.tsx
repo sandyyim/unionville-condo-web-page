@@ -21,7 +21,11 @@ export function Header() {
           .join(" ")}
       >
         <div className={`wrap ${styles.inner}`}>
-          <Link href="#top" className={styles.brand} aria-label={site.name}>
+          <Link
+            href="#top"
+            className={styles.brand}
+            aria-label="The Unionville Luxury Condominium"
+          >
             <Logo compact={scrolled} />
           </Link>
           <nav className={styles.nav} aria-label="Primary">

@@ -32,7 +32,7 @@
   margin: 1.35rem 0 1.5rem;
   color: rgba(247, 243, 238, 0.78);
   font-size: 1.05rem;
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.65;
 }
 
@@ -48,7 +48,7 @@
   padding: 0.55rem 0;
   color: rgba(247, 243, 238, 0.78);
   font-size: 1rem;
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.65;
 }
 
@@ -97,7 +97,7 @@
   margin-bottom: 1.6rem;
   color: var(--muted);
   font-size: 1.02rem;
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.65;
 }
 
@@ -136,7 +136,7 @@
   padding: 0.8rem 0.85rem;
   font-family: var(--font-body);
   font-size: 1.05rem;
-  font-weight: 300;
+  font-weight: 400;
 }
 
 .field input::placeholder {
@@ -171,7 +171,7 @@
   padding: 0.7rem 0.55rem;
   font-family: var(--font-body);
   font-size: 0.8125rem;
-  font-weight: 300;
+  font-weight: 400;
   letter-spacing: 0.04em;
   line-height: 1.2;
   white-space: nowrap;
@@ -198,7 +198,7 @@
 }
 
 .calLabel span:last-child {
-  font-weight: 300;
+  font-weight: 400;
   letter-spacing: 0.08em;
   text-align: right;
 }
@@ -225,7 +225,7 @@
   background: #fff;
   color: var(--ink);
   font-family: var(--font-body);
-  font-weight: 300;
+  font-weight: 400;
   cursor: pointer;
 }
 
@@ -262,7 +262,7 @@
   color: var(--ink);
   font-family: var(--font-body);
   font-size: 1rem;
-  font-weight: 300;
+  font-weight: 400;
   cursor: pointer;
 }
 
@@ -281,7 +281,7 @@
   margin-top: 0.9rem;
   color: var(--muted);
   font-size: 1rem;
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.65;
 }
 
@@ -299,7 +299,7 @@
   color: var(--ink);
   font-family: var(--font-body);
   font-size: 1rem;
-  font-weight: 300;
+  font-weight: 400;
   cursor: pointer;
 }
 
@@ -315,7 +315,7 @@
   border: 1px solid rgba(26, 23, 20, 0.12);
   color: var(--muted);
   font-size: 0.8125rem;
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.65;
 }
 
@@ -323,7 +323,7 @@
   color: var(--accent);
   font-style: normal;
   font-size: 0.8125rem;
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.65;
 }
 
@@ -356,7 +356,7 @@
   align-items: flex-start;
   color: var(--muted);
   font-size: 0.8125rem;
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.65;
 }
 
