@@ -21,10 +21,10 @@
 
 .modelName {
   font-family: var(--font-heading);
-  font-weight: 500;
+  font-weight: 600;
   font-size: clamp(1.75rem, 2.3vw, 2.25rem);
-  line-height: 1.08;
-  letter-spacing: 0.01em;
+  line-height: 1.05;
+  letter-spacing: 0;
   color: var(--ink);
 }
 

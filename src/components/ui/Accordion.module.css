@@ -12,6 +12,9 @@
   padding: 1.25rem 0;
   font-family: var(--font-heading);
   font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.05;
 }
 
 .summary::-webkit-details-marker {
