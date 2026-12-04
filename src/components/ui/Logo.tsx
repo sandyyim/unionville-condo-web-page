@@ -7,17 +7,14 @@ type Props = {
 
 export function Logo({ compact = false, className }: Props) {
   return (
-    <svg
+    <img
+      src="/images/logo.png"
+      alt=""
+      width={750}
+      height={191}
       className={[styles.logo, compact ? styles.compact : "", className]
         .filter(Boolean)
         .join(" ")}
-      viewBox="0 0 248 40"
-      role="img"
-      aria-label="Unionville"
-    >
-      <text x="0" y="30" className={styles.wordmark}>
-        Unionville
-      </text>
-    </svg>
+    />
   );
 }

@@ -1,21 +1,21 @@
 import type { Metadata, Viewport } from "next";
-import { Jost, Playfair_Display } from "next/font/google";
+import { Bodoni_Moda, Poppins } from "next/font/google";
 import { GoogleTagManager } from "@next/third-parties/google";
 import { getSiteUrl } from "@/lib/site-url";
 import "./globals.css";
 
-const playfair = Playfair_Display({
-  variable: "--font-playfair",
+const bodoni = Bodoni_Moda({
+  variable: "--font-bodoni",
   subsets: ["latin"],
   display: "swap",
-  weight: ["500"],
+  weight: ["500", "600", "700"],
 });
 
-const jost = Jost({
-  variable: "--font-jost",
+const poppins = Poppins({
+  variable: "--font-poppins",
   subsets: ["latin"],
   display: "swap",
-  weight: ["300", "500"],
+  weight: ["400", "500", "600"],
 });
 
 export const viewport: Viewport = {
@@ -60,7 +60,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
-      className={`${playfair.variable} ${jost.variable}`}
+      className={`${bodoni.variable} ${poppins.variable}`}
     >
       {gtmId ? <GoogleTagManager gtmId={gtmId} /> : null}
       <body>{children}</body>

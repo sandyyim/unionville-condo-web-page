@@ -87,7 +87,7 @@
   max-width: 40rem;
   color: var(--muted);
   font-size: 1.05rem;
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.65;
 }
 
@@ -169,7 +169,7 @@
 
 .meta dd {
   font-size: 1rem;
-  font-weight: 300;
+  font-weight: 400;
   line-height: 1.45;
   color: var(--ink);
 }

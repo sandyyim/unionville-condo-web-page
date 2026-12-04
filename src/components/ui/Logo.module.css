@@ -1,17 +1,22 @@
 .logo {
   width: auto;
-  height: 2rem;
-  overflow: visible;
+  height: 3.7rem;
 }
 
 .compact {
-  height: 1.5rem;
+  height: 2.85rem;
 }
 
-.wordmark {
-  fill: currentColor;
-  font-family: var(--font-heading);
-  font-size: 28px;
-  font-weight: 500;
-  letter-spacing: 0.06em;
+@media (max-width: 979px) {
+  .logo,
+  .compact {
+    height: 3.15rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .logo,
+  .compact {
+    height: 2.55rem;
+  }
 }
