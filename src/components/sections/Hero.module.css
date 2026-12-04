@@ -18,10 +18,21 @@
   overflow: hidden;
 }
 
-.image {
+.image,
+.video {
   object-fit: cover;
   object-position: center center;
+}
+
+.image {
   animation: kenburns 18s var(--ease) infinite alternate;
+}
+
+.video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
 }
 
 .overlay {
