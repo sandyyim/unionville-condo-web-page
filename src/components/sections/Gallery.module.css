@@ -34,7 +34,7 @@
 
 .hero .image {
   height: 320px;
-  object-position: center 32%;
+  object-position: center;
 }
 
 .tile .image {
@@ -42,12 +42,21 @@
 }
 
 .top .image {
-  object-position: center 46%;
+  object-position: center 42%;
 }
 
 .rail .image {
-  object-position: center 12%;
-  transform: scale(1.22);
+  object-position: center 38%;
+  transform: none;
+}
+
+.lowerA .image {
+  object-position: center 46%;
+}
+
+.lowerB .image {
+  object-position: 38% 62%;
+  transform: none;
 }
 
 .caption {

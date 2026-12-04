@@ -1,46 +1,48 @@
 export const location = {
-  title: "Close to the village",
-  mapTitle: "Unionville approximate area map",
+  title: "Kennedy Road & 16th Avenue",
+  description:
+    "Scenic parks, winding trails, grocery stores, restaurants, and excellent schools, in one of Markham's most coveted neighborhoods. At the corner of Kennedy Road and 16th Avenue, in the Angus Glen community.",
+  mapTitle: "9332 Kennedy Road, Markham",
   travelChips: [
-    { icon: "train", label: "Unionville GO Station", value: "Nearby" },
-    { icon: "car", label: "Highway 407", value: "Nearby" },
-    { icon: "car", label: "Highway 404", value: "Nearby" },
-    { icon: "shop", label: "Main Street Unionville", value: "Walk" },
-    { icon: "shop", label: "Downtown Markham", value: "Short drive" },
-    { icon: "hospital", label: "Markham Stouffville Hospital", value: "Nearby" },
+    { icon: "car", label: "Highways 404 & 407", value: "Easy access" },
+    { icon: "shop", label: "Main Street Unionville", value: "Historic village" },
+    { icon: "shop", label: "The Village Grocer", value: "A stroll away" },
+    { icon: "shop", label: "Markville Mall", value: "Moments away" },
+    { icon: "car", label: "Downtown Markham", value: "The city" },
+    { icon: "car", label: "Angus Glen Golf Club", value: "Nearby fairways" },
   ],
   columns: [
     {
-      title: "Schools & learning",
+      title: "Nature",
       items: [
-        "Unionville Public School",
-        "Unionville High School",
-        "Buttonville Public School",
-        "Unionville Library",
-        "Varley Art Gallery",
-      ],
-    },
-    {
-      title: "Village life",
-      items: [
-        "Main Street Unionville shops",
         "Toogood Pond",
-        "Crosby Park",
-        "Stiver Mill",
-        "Cafés and restaurants along Main Street",
+        "Rouge Valley Trail",
+        "Arthur Stollery Common",
+        "Eleanor Casely Park",
+        "Angus Glen Golf Club",
+        "Upper Unionville Golf Club",
       ],
     },
     {
-      title: "Getting around",
+      title: "Grocery",
       items: [
-        "Unionville GO Station",
-        "Highway 407",
-        "Highway 404",
+        "Main Street Unionville",
+        "The Village Grocer",
+        "Markville Mall",
+        "Stores, streetscapes, and restaurants",
+      ],
+    },
+    {
+      title: "Neighborhoods",
+      items: [
+        "Kennedy Road and 16th Avenue",
+        "Angus Glen community",
+        "Highways 404 and 407",
         "Downtown Markham",
-        "York Region transit",
+        "A 100-acre park oasis",
       ],
     },
   ],
   mapEmbedUrl:
-    "https://maps.google.com/maps?q=Main%20Street%20Unionville%2C%20Markham%2C%20Ontario&z=14&output=embed",
+    "https://maps.google.com/maps?q=9332%20Kennedy%20Road%2C%20Markham%2C%20Ontario&z=15&output=embed",
 } as const;

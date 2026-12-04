@@ -1,39 +1,33 @@
+.lead :global(header) {
+  max-width: none;
+}
+
+.lead :global(h2) {
+  white-space: nowrap;
+  font-size: clamp(1.25rem, 5.9vw, 3.6rem);
+}
+
+.lead :global(p) {
+  max-width: none;
+}
+
+@media (min-width: 1280px) {
+  .lead :global(p) {
+    white-space: nowrap;
+    font-size: 0.9rem;
+  }
+}
+
 .toolbar {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  justify-content: space-between;
-  gap: 1rem 1.5rem;
+  justify-content: flex-end;
+  margin-bottom: 1.15rem;
 }
 
-.tabs {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-}
-
-.tab {
-  border: 1px solid var(--line);
-  background: transparent;
-  min-height: 2.75rem;
-  padding: 0.65rem 1rem;
-  cursor: pointer;
-  font: inherit;
-  font-size: 0.6875rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-}
-
-.tabActive {
-  border-color: var(--brand);
-  background: var(--brand);
-  color: var(--porcelain);
-}
-
-.tab:focus-visible,
 .arrow:focus-visible,
-.track:focus-visible {
+.track:focus-visible,
+.photoButton:focus-visible,
+.planLink:focus-visible {
   outline: 2px solid var(--accent-light);
   outline-offset: 3px;
 }
@@ -82,24 +76,17 @@
   height: 1.15rem;
 }
 
-.note {
-  margin: 1rem 0 1.15rem;
-  max-width: 40rem;
-  color: var(--muted);
-  font-size: 1.05rem;
-  font-weight: 400;
-  line-height: 1.65;
-}
-
 .track {
   display: flex;
   gap: 1rem;
   overflow-x: auto;
+  overscroll-behavior-x: contain;
   scroll-snap-type: x mandatory;
   scroll-behavior: smooth;
   scrollbar-width: none;
   margin-bottom: 1.5rem;
   padding-bottom: 0.15rem;
+  -webkit-overflow-scrolling: touch;
 }
 
 .track::-webkit-scrollbar {
@@ -117,16 +104,27 @@
 
 .photo {
   position: relative;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: 1414 / 1688;
   overflow: hidden;
-  background: var(--mist);
+  background: #fff;
+}
+
+.photoButton {
+  display: block;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
 }
 
 .image {
+  display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center;
+  object-fit: contain;
+  object-position: center top;
 }
 
 .copy {
@@ -153,7 +151,7 @@
 
 .meta div {
   display: grid;
-  grid-template-columns: 4.5rem 1fr;
+  grid-template-columns: 5.5rem 1fr;
   gap: 0.75rem;
   align-items: baseline;
 }
@@ -176,12 +174,18 @@
 
 .planLink {
   margin-top: auto;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
   font-size: 0.6875rem;
   font-weight: 500;
   letter-spacing: 0.14em;
   line-height: 1.4;
+  text-align: left;
   text-transform: uppercase;
   color: var(--accent);
+  cursor: pointer;
 }
 
 .planLink:hover {
@@ -213,6 +217,10 @@
 @media (min-width: 860px) {
   .card {
     flex-basis: calc((100% - 2rem) / 3);
+  }
+
+  .track[data-count="1"] .card {
+    flex-basis: min(26rem, 100%);
   }
 
   .track[data-count="2"] .card {

@@ -8,16 +8,11 @@
   gap: 2rem;
 }
 
-.brand {
-  font-family: var(--font-heading);
-  font-size: 1.75rem;
-  font-weight: 500;
-  margin-bottom: 0.5rem;
-}
-
-.contact {
-  color: rgba(247, 243, 238, 0.72);
-  font-size: 0.9375rem;
+.wordmark {
+  display: block;
+  width: auto;
+  height: 4.25rem;
+  max-width: 100%;
 }
 
 .disclaimer {
