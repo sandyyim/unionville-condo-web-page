@@ -11,15 +11,14 @@ export function About() {
         <Reveal>
           <SectionHead
             eyebrow="The building"
-            title="Where you belong"
-            description="Condominium residences in historic Unionville, a short walk from Main Street."
+            title="Where You Belong"
+            description="Inspired by classical Italian architecture, the Unionville Condominium blends history with modern design and brings a timeless landmark to the Angus Glen Community."
           />
           <p className={styles.body}>
-            Unionville is a village first. This condominium is planned to sit
-            inside that setting: suites from one to three bedrooms, shared
-            amenity space, and Main Street, Toogood Pond and Unionville GO
-            close by. Names, sizes and renderings on this page are placeholders
-            until the vendor publishes final materials.
+            A two-storey grand lobby inspired by a hotel, 
+            coupled with a Fireplace Lounge detailed for a custom home, 
+            adds the final layer to the architectural vocabulary of Unionville. 
+            Bold, contemporary, yet luxurious and functional, this stands as the modern landmark that the residents truly deserve.
           </p>
         </Reveal>
         <Reveal className={styles.media}>

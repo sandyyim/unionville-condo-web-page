@@ -8,7 +8,11 @@ export function Location() {
   return (
     <section id="location" className="pad sectionAlt">
       <div className="wrap">
-        <SectionHead eyebrow="Location" title={location.title} />
+        <SectionHead
+          eyebrow="Location"
+          title={location.title}
+          description={location.description}
+        />
         <div className={styles.chips}>
           {location.travelChips.map((chip) => (
             <Chip key={chip.label} icon={chip.icon} label={chip.label} value={chip.value} />

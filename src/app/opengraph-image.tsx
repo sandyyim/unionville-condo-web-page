@@ -37,7 +37,7 @@ export default function OpenGraphImage() {
           Unionville
         </div>
         <div style={{ fontSize: 32, marginTop: 24, color: "#D6C4AF" }}>
-          Condominium living in historic Unionville
+          Unionville Condominium living in coveted neighborhoods
         </div>
       </div>
     ),

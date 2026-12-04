@@ -20,8 +20,8 @@ export function Gallery() {
       <div className="wrap">
         <SectionHead
           eyebrow="Gallery"
-          title="Made for everyday living"
-          description="A first look at the building, with Main Street, Toogood Pond and Unionville GO close by."
+          title="Made for Everyday Living"
+          description="Step into a lifestyle defined by elegance, community, and nature."
         />
         <div className={styles.grid}>
           {images.gallery.map((photo) => (
@@ -44,7 +44,7 @@ export function Gallery() {
           ))}
           {images.galleryLife.map((photo, index) => (
             <Reveal
-              key={photo.src}
+              key={`${photo.caption}-${index}`}
               className={styles[lifeSlots[index]]}
             >
               <button

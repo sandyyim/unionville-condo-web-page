@@ -1,10 +1,11 @@
+import type { ReactNode } from "react";
 import { Eyebrow } from "./Eyebrow";
 import styles from "./SectionHead.module.css";
 
 type Props = {
   eyebrow?: string;
   title: string;
-  description?: string;
+  description?: ReactNode;
   align?: "left" | "center";
   dark?: boolean;
 };

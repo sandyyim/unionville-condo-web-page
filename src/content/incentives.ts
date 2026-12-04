@@ -6,8 +6,8 @@ type Point = {
 
 export const incentives = {
   whyHere: {
-    badge: "Why Unionville",
-    title: "A Village Address",
+    badge: "Why the Unionville Condominium",
+    title: "Connected to Everything",
     description: "Historic Main Street, with the city close by",
     points: [
       {
@@ -15,17 +15,17 @@ export const incentives = {
         text: " shops, dining and the library a short walk away",
       },
       {
-        strong: "Unionville GO",
-        text: " on the Stouffville line",
+        strong: "Elite Education Options",
+        text: " for your children",
       },
       {
         before: "Highway ",
-        strong: "407 and 404",
+        strong: "404 and 407",
         text: " nearby",
       },
       {
-        strong: "Toogood Pond",
-        text: " and village parks for everyday walks",
+        strong: "Angus Glen Golf Club & Community Centre",
+        text: " for active lifestyle",
       },
     ] satisfies Point[],
   },

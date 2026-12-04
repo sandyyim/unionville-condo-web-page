@@ -21,7 +21,7 @@ const buyerLabels: Record<(typeof buyerTypes)[number], string> = {
 const points = [
   "First look at floor plans and pricing",
   "Priority suite selection before public launch",
-  "One-, two- and three-bedroom suites",
+  "Two- and three-bedroom suites",
   "Updates as releases are announced",
   "No obligation to purchase",
 ];
@@ -195,7 +195,7 @@ export function Register() {
       <div className={`wrap ${styles.row}`}>
         <div>
           <span className={styles.eyebrow}>Registration open</span>
-          <h2 className={styles.title}>Be among the first.</h2>
+          <h2 className={styles.title}>Be Among the First.</h2>
           <p className={styles.lede}>
             Register to receive suite news and upcoming release information.
           </p>
@@ -218,7 +218,7 @@ export function Register() {
             </>
           ) : (
             <>
-              <h3 className={styles.cardTitle}>Book your appointment</h3>
+              <h3 className={styles.cardTitle}>Book Your Appointment</h3>
               <p className={styles.cardLead}>
                 Choose a time to visit. We’ll share community news, floor plans
                 and upcoming release information.
