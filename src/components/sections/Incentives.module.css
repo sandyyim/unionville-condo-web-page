@@ -1,0 +1,91 @@
+.section {
+  background: var(--brand-deep);
+}
+
+.grid {
+  display: grid;
+  gap: 2.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.panel {
+  padding: 1.85rem 1.7rem 1.65rem;
+  border: 1px solid rgba(214, 196, 175, 0.55);
+  border-radius: 0.35rem;
+  background: var(--brand);
+  color: var(--porcelain);
+}
+
+.kicker {
+  display: block;
+  margin: 0 0 1.15rem;
+  color: rgba(247, 243, 238, 0.82);
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.panel .title {
+  font-family: var(--font-heading);
+  font-size: clamp(1.75rem, 2.3vw, 2.25rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: 0.01em;
+  color: var(--porcelain);
+  margin-bottom: 0;
+}
+
+.lead {
+  margin-top: 1.15rem;
+  margin-bottom: 0;
+  color: rgba(247, 243, 238, 0.78);
+  font-size: 1.02rem;
+  font-weight: 300;
+  line-height: 1.65;
+}
+
+.points {
+  list-style: none;
+  display: grid;
+  gap: 0.85rem;
+  margin-top: 22px;
+}
+
+.points li {
+  display: grid;
+  grid-template-columns: 1.35rem 1fr;
+  gap: 0.65rem;
+  align-items: start;
+  color: rgba(247, 243, 238, 0.78);
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.65;
+}
+
+.points strong {
+  color: var(--accent-light);
+  font-weight: 500;
+}
+
+.mark {
+  display: flex;
+  color: var(--accent-light);
+  margin-top: 0.28rem;
+}
+
+.finePrint {
+  font-size: 0.8125rem;
+  color: rgba(247, 243, 238, 0.55);
+  max-width: 52rem;
+}
+
+@media (min-width: 980px) {
+  .grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.35rem;
+    align-items: stretch;
+  }
+}

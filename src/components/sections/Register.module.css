@@ -1,0 +1,423 @@
+.section {
+  background: var(--brand-deep);
+}
+
+.row {
+  display: grid;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.eyebrow {
+  display: block;
+  margin-bottom: 1.35rem;
+  color: var(--accent-light);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.34em;
+  line-height: 1.65;
+  text-transform: uppercase;
+}
+
+.title {
+  max-width: 11ch;
+  font-size: clamp(2.2rem, 4.6vw, 3.6rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: 0.01em;
+}
+
+.lede {
+  max-width: 28rem;
+  margin: 1.35rem 0 1.5rem;
+  color: rgba(247, 243, 238, 0.78);
+  font-size: 1.05rem;
+  font-weight: 300;
+  line-height: 1.65;
+}
+
+.points {
+  list-style: none;
+  max-width: 34rem;
+}
+
+.points li {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  padding: 0.55rem 0;
+  color: rgba(247, 243, 238, 0.78);
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.65;
+}
+
+.points li::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  margin-top: 0.5rem;
+  flex: none;
+  background: var(--accent-light);
+  transform: rotate(45deg);
+}
+
+.badge {
+  display: inline-block;
+  margin-top: 1.75rem;
+  padding: 0.7rem 0.95rem;
+  border: 1px solid var(--accent-light);
+  color: var(--accent-light);
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.card {
+  background: var(--porcelain);
+  color: var(--ink);
+  padding: clamp(1.5rem, 3vw, 2.75rem);
+}
+
+.section .card :is(h2, h3) {
+  color: var(--ink);
+}
+
+.cardTitle {
+  margin-bottom: 0.4rem;
+  font-size: clamp(1.75rem, 2.3vw, 2.25rem);
+  font-weight: 500;
+  line-height: 1.08;
+  letter-spacing: 0.01em;
+}
+
+.cardLead {
+  margin-bottom: 1.6rem;
+  color: var(--muted);
+  font-size: 1.02rem;
+  font-weight: 300;
+  line-height: 1.65;
+}
+
+.form {
+  display: grid;
+  gap: 1rem;
+}
+
+.nameRow {
+  display: grid;
+  gap: 1rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.field span,
+.who legend,
+.calLabel {
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.field input {
+  width: 100%;
+  border: 1px solid rgba(26, 23, 20, 0.14);
+  background: #fff;
+  color: var(--ink);
+  padding: 0.8rem 0.85rem;
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 300;
+}
+
+.field input::placeholder {
+  color: rgba(26, 23, 20, 0.4);
+}
+
+.who {
+  border: 0;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.who legend {
+  float: none;
+  width: 100%;
+  padding: 0;
+}
+
+.pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.pill {
+  flex: 1 1 auto;
+  border: 1px solid rgba(26, 23, 20, 0.14);
+  background: #fff;
+  color: var(--muted);
+  padding: 0.7rem 0.55rem;
+  font-family: var(--font-body);
+  font-size: 0.8125rem;
+  font-weight: 300;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.pillOn {
+  border-color: var(--brand-deep);
+  background: var(--brand-deep);
+  color: var(--porcelain);
+}
+
+.calendar {
+  border: 1px solid rgba(26, 23, 20, 0.12);
+  background: #fff;
+  padding: 1rem 1rem 0.9rem;
+}
+
+.calLabel {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.85rem;
+}
+
+.calLabel span:last-child {
+  font-weight: 300;
+  letter-spacing: 0.08em;
+  text-align: right;
+}
+
+.calHead {
+  display: grid;
+  grid-template-columns: 2.75rem 1fr 2.75rem;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.calHead strong {
+  font-family: var(--font-body);
+  font-size: 1.05rem;
+  font-weight: 500;
+  letter-spacing: 0.01em;
+  text-align: center;
+}
+
+.nav {
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid rgba(26, 23, 20, 0.14);
+  background: #fff;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-weight: 300;
+  cursor: pointer;
+}
+
+.nav:disabled {
+  color: rgba(26, 23, 20, 0.28);
+  cursor: default;
+}
+
+.week,
+.days {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+}
+
+.week {
+  margin-bottom: 0.35rem;
+  color: var(--muted);
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.days {
+  gap: 0.25rem;
+}
+
+.day {
+  aspect-ratio: 1;
+  border: 1px solid #e3dbd4;
+  background: #fbfaf8;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 300;
+  cursor: pointer;
+}
+
+.day:disabled {
+  color: #b7ada5;
+  cursor: default;
+}
+
+.day.dayOn {
+  border-color: var(--brand-deep);
+  background: var(--brand-deep);
+  color: #fff;
+}
+
+.chosen {
+  margin-top: 0.9rem;
+  color: var(--muted);
+  font-size: 1rem;
+  font-weight: 300;
+  line-height: 1.65;
+}
+
+.times {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem;
+  margin-top: 0.65rem;
+}
+
+.time {
+  height: 42px;
+  border: 1px solid rgba(26, 23, 20, 0.14);
+  background: #fff;
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 300;
+  cursor: pointer;
+}
+
+.time.timeOn {
+  border-color: var(--brand-deep);
+  background: var(--brand-deep);
+  color: #fff;
+}
+
+.hint {
+  margin-top: 0.85rem;
+  padding: 0.75rem 0.8rem;
+  border: 1px solid rgba(26, 23, 20, 0.12);
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 300;
+  line-height: 1.65;
+}
+
+.error {
+  color: var(--accent);
+  font-style: normal;
+  font-size: 0.8125rem;
+  font-weight: 300;
+  line-height: 1.65;
+}
+
+.submit {
+  width: 100%;
+  border: 0;
+  background: var(--accent-light);
+  color: var(--brand-deep);
+  padding: 0.95rem 1.4rem;
+  font-family: var(--font-body);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  cursor: pointer;
+}
+
+.submit:hover {
+  background: #c2b2a3;
+}
+
+.submit:disabled {
+  cursor: wait;
+  opacity: 0.7;
+}
+
+.legal {
+  display: flex;
+  gap: 0.65rem;
+  align-items: flex-start;
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 300;
+  line-height: 1.65;
+}
+
+.legal input {
+  margin-top: 0.2rem;
+  flex: none;
+}
+
+@media (max-width: 720px) {
+  .card {
+    padding: 1.15rem 1rem 1.25rem;
+  }
+
+  .calLabel {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+  }
+
+  .calLabel span:last-child {
+    text-align: left;
+  }
+
+  .pills {
+    flex-direction: column;
+  }
+
+  .pill {
+    width: 100%;
+    min-height: 2.75rem;
+    white-space: normal;
+  }
+
+  .calendar {
+    padding: 0.85rem 0.7rem 0.8rem;
+  }
+
+  .week {
+    letter-spacing: 0.04em;
+    font-size: 0.65rem;
+  }
+
+  .days {
+    gap: 0.3rem;
+  }
+
+  .day {
+    min-height: 2.35rem;
+    font-size: 0.95rem;
+  }
+}
+
+@media (min-width: 720px) {
+  .nameRow {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (min-width: 980px) {
+  .row {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 4.375rem;
+  }
+}

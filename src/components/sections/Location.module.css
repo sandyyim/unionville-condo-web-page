@@ -1,0 +1,65 @@
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.columns {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.column {
+  border: 1px solid var(--line);
+  background: #fff;
+  padding: 1rem 1.25rem;
+}
+
+.columnTitle {
+  font-size: 1.05rem;
+  margin-bottom: 0;
+  padding-bottom: 0.7rem;
+  border-bottom: 2px solid var(--ink);
+}
+
+.column ul {
+  list-style: none;
+  color: var(--muted);
+}
+
+.column li {
+  padding: 0.7rem 0;
+  border-bottom: 1px solid var(--line);
+  line-height: 1.4;
+}
+
+.column li:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.mapWrap {
+  border: 1px solid var(--line);
+  overflow: hidden;
+  background: #fff;
+}
+
+.map {
+  width: 100%;
+  min-height: 280px;
+  border: 0;
+}
+
+@media (min-width: 720px) {
+  .map {
+    min-height: 360px;
+  }
+}
+
+@media (min-width: 980px) {
+  .columns {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}

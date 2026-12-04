@@ -1,0 +1,40 @@
+.overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background: rgba(28, 25, 23, 0.55);
+}
+
+.panel {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: min(100%, 22rem);
+  background: var(--brand-deep);
+  color: var(--porcelain);
+  padding: max(1.25rem, env(safe-area-inset-top)) 1.25rem
+    max(1.5rem, env(safe-area-inset-bottom));
+  overflow-y: auto;
+}
+
+.close {
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: transparent;
+  color: inherit;
+  min-height: 2.75rem;
+  padding: 0.65rem 0.9rem;
+  margin-bottom: 1.25rem;
+  cursor: pointer;
+}
+
+.nav {
+  display: grid;
+  gap: 1rem;
+}
+
+.link {
+  display: flex;
+  align-items: center;
+  min-height: 3rem;
+  font-size: 1.25rem;
+  letter-spacing: 0.04em;
+}

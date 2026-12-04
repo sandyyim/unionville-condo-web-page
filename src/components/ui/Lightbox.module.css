@@ -1,0 +1,29 @@
+.dialog {
+  border: none;
+  padding: 0;
+  max-width: min(92vw, 960px);
+  background: var(--brand-deep);
+  color: var(--porcelain);
+}
+
+.dialog::backdrop {
+  background: rgba(28, 25, 23, 0.72);
+}
+
+.close {
+  position: absolute;
+  top: 0.75rem;
+  right: 0.75rem;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: transparent;
+  color: inherit;
+  padding: 0.35rem 0.65rem;
+  cursor: pointer;
+}
+
+.image {
+  width: 100%;
+  height: auto;
+  max-height: 85vh;
+  object-fit: contain;
+}

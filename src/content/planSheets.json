@@ -1,0 +1,32 @@
+{
+  "one-bed": {
+    "The Linden": [
+      {
+        "label": "Floor plan",
+        "src": "/images/plans/one-bed.png",
+        "width": 720,
+        "height": 960
+      }
+    ]
+  },
+  "two-bed": {
+    "The Maple": [
+      {
+        "label": "Floor plan",
+        "src": "/images/plans/two-bed.png",
+        "width": 720,
+        "height": 960
+      }
+    ]
+  },
+  "three-bed": {
+    "The Oak": [
+      {
+        "label": "Floor plan",
+        "src": "/images/plans/three-bed.png",
+        "width": 720,
+        "height": 960
+      }
+    ]
+  }
+}
